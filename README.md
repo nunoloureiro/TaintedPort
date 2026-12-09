@@ -123,6 +123,12 @@ docker start taintedport         # Start
 
 A cron job runs `docker restart taintedport` every Monday at 00:00 UTC. Since the container entrypoint always resets the SQLite database on start, this gives a fresh environment each week.
 
+### GitHub Actions restart
+
+The hosted instance restarts at **00:17 and 12:17 UTC**. For a manual restart, select **Actions → Restart TaintedPort → Run workflow** on the default branch. Every restart resets SQLite.
+
+Set `TAINTEDPORT_SSH_HOST`, `TAINTEDPORT_SSH_USER`, `TAINTEDPORT_SSH_KEY`, and `TAINTEDPORT_SSH_KNOWN_HOSTS` (the verified host key entry). The runner needs SSH access and the login needs passwordless sudo for `docker restart taintedport`. Remove the old host reset cron when switching to Actions.
+
 ## Distribute the Container
 
 ### Push to Docker Hub (for sharing)
