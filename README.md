@@ -125,7 +125,7 @@ A cron job runs `docker restart taintedport` every Monday at 00:00 UTC. Since th
 
 ### Restart the hosted instance from GitHub
 
-On the default branch, the **Restart TaintedPort** workflow runs at 00:17, 08:17, and 16:17 UTC. To restart manually, open **Actions → Restart TaintedPort → Run workflow** and select the default branch. Each restart resets the hosted SQLite database.
+On the default branch, the **Restart TaintedPort** workflow runs at 00:17 and 12:17 UTC. To restart manually, open **Actions → Restart TaintedPort → Run workflow** and select the default branch. Each restart resets the hosted SQLite database.
 
 Map the existing deployment credentials to these Actions secrets:
 
